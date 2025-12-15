@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=SmoothMover
+comment0.text=\r\n\ SmoothMover\ allows\ for\ smooth\ sub-pixel\ movement.\r\n\ It\ tracks\ exact\ coordinates\ using\ doubles.\r\n
+comment1.params=
+comment1.target=SmoothMover()
+comment2.params=x\ y
+comment2.target=void\ setLocation(double,\ double)
+comment2.text=\r\n\ Set\ the\ location\ using\ exact\ coordinates.\r\n
+comment3.params=x\ y
+comment3.target=void\ setLocation(int,\ int)
+comment3.text=\r\n\ Set\ the\ location\ using\ integer\ coordinates.\r\n
+comment4.params=
+comment4.target=double\ getExactX()
+comment4.text=\r\n\ Return\ the\ exact\ x-coordinate.\r\n
+comment5.params=
+comment5.target=double\ getExactY()
+comment5.text=\r\n\ Return\ the\ exact\ y-coordinate.\r\n
+numComments=6

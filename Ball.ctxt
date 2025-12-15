@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Ball
+comment1.params=
+comment1.target=Ball()
+comment2.params=
+comment2.target=void\ createImage()
+comment3.params=
+comment3.target=void\ act()
+comment4.params=
+comment4.target=void\ spawnTrail()
+comment5.params=
+comment5.target=void\ followPaddle()
+comment6.params=
+comment6.target=void\ checkLaunch()
+comment7.params=
+comment7.target=void\ moveBall()
+comment8.params=
+comment8.target=void\ checkCollisions()
+comment9.params=
+comment9.target=void\ checkOutBounds()
+numComments=10
